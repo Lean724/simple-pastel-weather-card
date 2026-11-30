@@ -39,19 +39,29 @@ Home Assistant **Sections** uses a 12-column grid (1 visual block = 3 columns):
 
 ## Installation
 
+### HACS (Recommended)
+
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Lean724&repository=simple-pastel-weather-card&category=plugin)
+
+1. Open **HACS** in your Home Assistant instance.
+2. Search for **Simple Pastel Weather Card**.
+3. Click **Download** and reload your browser when prompted.
+
+### HACS (Custom Repository)
+
+If the repository is not yet available in the default HACS catalog:
+
+1. Open **HACS → Custom repositories**.
+2. Add `https://github.com/Lean724/simple-pastel-weather-card` with category **Dashboard**.
+3. Search for **Simple Pastel Weather Card**, click **Download**, and reload your browser.
+
 ### Manual Installation
 
-1. Download `simple-pastel-weather-card.js` from the repository root (or `dist/simple-pastel-weather-card.js`).
+1. Download `simple-pastel-weather-card.js` from the [latest release](https://github.com/Lean724/simple-pastel-weather-card/releases/latest) (or repository root).
 2. Copy it to your Home Assistant `config/www/simple-pastel-weather-card.js` folder.
 3. Add the resource in **Settings → Dashboards → Resources**:
    - URL: `/local/simple-pastel-weather-card.js`
    - Type: **JavaScript Module**
-
-### HACS (Custom Repository)
-
-1. Open **HACS → Frontend → Custom repositories**.
-2. Add the repository URL with category **Dashboard**.
-3. Install **Simple Pastel Weather Card** and reload your browser.
 
 ---
 
